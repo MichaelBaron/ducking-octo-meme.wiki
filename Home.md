@@ -2,6 +2,6 @@
 
 Glad you're here. Your ideas, feedback and work are most welcome.
 
-## Go OctoCats!!
+## Go OctoCats!! & SeaHawks
 
 The end
